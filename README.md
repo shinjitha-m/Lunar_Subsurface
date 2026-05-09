@@ -1,6 +1,6 @@
 # Lunar Subsurface Intelligence Platform
 
-A React dashboard for analysing LRO Mini-RF radar observations to support Artemis mission site selection. Built for IOT552U (Business Organisation and Decision Making).
+A React dashboard for analysing LRO Mini-RF radar observations to support Artemis mission site selection. Built for coursework assignment.
 
 ## Features
 

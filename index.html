@@ -1,0 +1,41 @@
+export type FeatureType = "Buried_Boulder" | "Bedrock" | "Water_Ice" | "Void" | "Regolith_Discontinuity";
+
+export type Observation = {
+  observationId: string;
+  orbit: number;
+  site: string;
+  lat: number;
+  lon: number;
+  mode: "S-band" | "X-band";
+  incidence: number;
+  frequencyGHz: number;
+  hIntensity: number;
+  vIntensity: number;
+  cpr: number;
+  resolutionM: number;
+  snr: number;
+  dielectric: number;
+  roughness: number;
+  resourceProb: number;
+};
+
+export type Feature = {
+  id: number;
+  observationId: string;
+  site: string;
+  type: FeatureType;
+  depth: number;
+  confidence: number;
+  diameter: number;
+  x: number;
+  y: number;
+};
+
+export type Site = {
+  name: string;
+  lat: number;
+  lon: number;
+  access: number;
+  illumination: number;
+  comms: number;
+};
